@@ -1,0 +1,6 @@
+{
+  "name": "Timetable Generator",
+  "description": "Generate structured, interactive timetables from teacher-submitted PDFs and images of schedules using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
